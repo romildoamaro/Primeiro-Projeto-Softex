@@ -1,0 +1,39 @@
+body {
+    margin: 50px 40% 50px 40%;
+    background: #98bbbb;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+table, th, td {
+    background: #f2f2f2;
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 8px;
+    text-align: center
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+input {
+    border-radius: 5px;
+}
+
+button {
+    background: #535c5c;
+    color: #ffffff;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #ffffff;
+    color: black;
+}
+
+.aprovado { 
+    color: green; 
+}
+.reprovado { 
+    color: red; 
+}
